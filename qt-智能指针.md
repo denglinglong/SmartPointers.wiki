@@ -9,5 +9,7 @@ qt 的智能指针包括：
 * QSharedDataPointer
 ## QSharedPointer
 QSharedPointer对应的头文件为
-`> #include<QSharedPointer>`
+
+`#include<QSharedPointer>`
+
 只要我们的qt版本大于qt4.5就可以使用这个类。
